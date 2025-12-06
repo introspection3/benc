@@ -54,7 +54,7 @@
     ```bash
     goos: windows
     goarch: amd64
-    pkg: github.com/deneonet/benc
+    pkg: github.com/introspection3/benc
     cpu: 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz
     BenchmarkUnsafeStringConversionPreAllocation-8    64019119        18.17 ns/op     0 B/op        0 allocs/op
     BenchmarkUnsafeStringConversion-8                 4851391         225.2 ns/op     1408 B/op     1 allocs/op
@@ -91,7 +91,7 @@
     ```bash
     goos: windows
     goarch: amd64
-    pkg: github.com/deneonet/benc
+    pkg: github.com/introspection3/benc
     cpu: 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz
     BenchmarkBS-8             141571              7760 ns/op
     BenchmarkFasterBS-8      5825556               244.6 ns/op

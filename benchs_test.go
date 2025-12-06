@@ -1,10 +1,11 @@
 package bstd
 
 import (
-	"github.com/deneonet/benc/bpre"
-	"github.com/deneonet/benc/btag"
-	"github.com/deneonet/benc/bunsafe"
 	"testing"
+
+	"github.com/introspection3/benc/bpre"
+	"github.com/introspection3/benc/btag"
+	"github.com/introspection3/benc/bunsafe"
 )
 
 func BenchmarkStringTag(b *testing.B) {

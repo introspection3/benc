@@ -7,11 +7,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/deneonet/benc/bmd"
+	"github.com/introspection3/benc/bmd"
 
-	"github.com/deneonet/benc/bpre"
-	"github.com/deneonet/benc/btag"
-	"github.com/deneonet/benc/bunsafe"
+	"github.com/introspection3/benc/bpre"
+	"github.com/introspection3/benc/btag"
+	"github.com/introspection3/benc/bunsafe"
 )
 
 func TestDataTypes_StringTag_Metadata(t *testing.T) {

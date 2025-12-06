@@ -2,8 +2,9 @@ package bunsafe
 
 import (
 	"errors"
-	"github.com/deneonet/benc/bmd"
 	"unsafe"
+
+	"github.com/introspection3/benc/bmd"
 )
 
 var ErrBytesToSmall = errors.New("insufficient data, given bytes are too small")

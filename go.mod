@@ -1,4 +1,4 @@
-module github.com/deneonet/benc
+module github.com/introspection3/benc
 
 go 1.21.4
 

@@ -2,8 +2,9 @@ package btag
 
 import (
 	"errors"
-	"github.com/deneonet/benc/bmd"
-	"github.com/deneonet/benc/bpre"
+
+	"github.com/introspection3/benc/bmd"
+	"github.com/introspection3/benc/bpre"
 )
 
 func SMarshalMF(s int, tag string) (int, []byte) {

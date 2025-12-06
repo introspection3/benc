@@ -2,9 +2,9 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/U7U4T5BU3)
 
-![go workflow](https://github.com/deneonet/benc/actions/workflows/go.yml/badge.svg)
-[![go report card](https://goreportcard.com/badge/github.com/deneonet/benc)](https://goreportcard.com/report/github.com/deneonet/benc)
-[![go reference](https://pkg.go.dev/badge/github.com/deneonet/benc.svg)](https://pkg.go.dev/github.com/deneonet/benc)
+![go workflow](https://github.com/introspection3/benc/actions/workflows/go.yml/badge.svg)
+[![go report card](https://goreportcard.com/badge/github.com/introspection3/benc)](https://goreportcard.com/report/github.com/introspection3/benc)
+[![go reference](https://pkg.go.dev/badge/github.com/introspection3/benc.svg)](https://pkg.go.dev/github.com/introspection3/benc)
 
 The fastest serializer in pure Golang.
 
@@ -35,7 +35,7 @@ The fastest serializer in pure Golang.
 Install BENC in any Golang Project
 
 ```bash
-go get github.com/deneonet/benc
+go get github.com/introspection3/benc
 ```
 
 ## Struct serialization
@@ -46,7 +46,7 @@ go get github.com/deneonet/benc
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
+	bstd "github.com/introspection3/benc"
 )
 
 type TestData struct {
@@ -128,8 +128,8 @@ func main() {
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
-	"github.com/deneonet/benc/btag"
+	bstd "github.com/introspection3/benc"
+	"github.com/introspection3/benc/btag"
 )
 
 func main() {
@@ -160,7 +160,7 @@ You can find all benchmarks in `benchs_test.go`.
 ```bash
 goos: windows
 goarch: amd64
-pkg: github.com/deneonet/benc
+pkg: github.com/introspection3/benc
 cpu: 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz
 BenchmarkStringTag-8    100000000  10.80 ns/op   3 B/op  1 allocs/op
 BenchmarkUIntTag-8      147857434  7.944 ns/op  2 B/op  1 allocs/op
@@ -174,7 +174,7 @@ Not a big difference but still faster.
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
+	bstd "github.com/introspection3/benc"
 )
 
 func main() {
@@ -229,9 +229,9 @@ Using pre-allocation, the buffer is reused instead of allocating one each time s
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
-	"github.com/deneonet/benc/bpre"
-	"github.com/deneonet/benc/bunsafe"
+	bstd "github.com/introspection3/benc"
+	"github.com/introspection3/benc/bpre"
+	"github.com/introspection3/benc/bunsafe"
 )
 
 func main() {
@@ -275,7 +275,7 @@ Little benchmark, with pre-allocation/buffer reuse and without, you can find the
 ```bash
 goos: windows
 goarch: amd64
-pkg: github.com/deneonet/benc
+pkg: github.com/introspection3/benc
 cpu: 11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz
 BenchmarkPreAllocations-8       320253640   3.612 ns/op   0 B/op   0 allocs/op
 BenchmarkNoPreAllocations-8     54564552   22.89 ns/op   24 B/op   1 allocs/op
@@ -290,8 +290,8 @@ recommended
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
-	"github.com/deneonet/benc/bunsafe"
+	bstd "github.com/introspection3/benc"
+	"github.com/introspection3/benc/bunsafe"
 )
 
 func main() {
@@ -369,7 +369,7 @@ package main
 
 import (
 	"bytes"
-	bstd "github.com/deneonet/benc"
+	bstd "github.com/introspection3/benc"
 )
 
 func main() {
@@ -428,8 +428,8 @@ func main() {
 package main
 
 import (
-	bstd "github.com/deneonet/benc"
-	"github.com/deneonet/benc/bmd"
+	bstd "github.com/introspection3/benc"
+	"github.com/introspection3/benc/bmd"
 )
 
 type TestData struct {

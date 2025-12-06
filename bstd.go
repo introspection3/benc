@@ -5,7 +5,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/deneonet/benc/bpre"
+	"github.com/introspection3/benc/bpre"
 	"golang.org/x/exp/constraints"
 )
 
